@@ -1,8 +1,9 @@
-import pandas as pd
-import json
 import logging
-from datetime import datetime, timedelta
-from typing import Dict, Any, List
+from datetime import datetime
+from typing import Dict, Any
+
+import pandas as pd
+
 from utils import (
     load_transactions_data,
     load_user_settings,
